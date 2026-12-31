@@ -8,8 +8,7 @@ updates:
       opentelemetry-security:
         applies-to: security-updates
         patterns:
-          - "go.opentelemetry.io/otel"
-          - "go.opentelemetry.io/otel/*"
+          - "go.opentelemetry.io/*"
       go:
         applies-to: version-updates
         patterns:
