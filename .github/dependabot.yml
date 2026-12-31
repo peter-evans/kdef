@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: "weekly"
     groups:
+      opentelemetry-security:
+        applies-to: security-updates
+        patterns:
+          - "go.opentelemetry.io/*"
       go:
         applies-to: version-updates
         patterns:
